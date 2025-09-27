@@ -1,0 +1,161 @@
+/* Google Material Symbols 아이콘의 스타일을 설정합니다. */
+.material-symbols-rounded {
+  /* FILL: 아이콘 내부를 채울지 여부 (1은 채움) */
+  /* wght: 아이콘 선의 굵기 (400은 보통) */
+  /* GRAD: 그라데이션 효과 (0은 없음) */
+  /* opsz: 아이콘의 광학적 크기 (24) */
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+  /* 아이콘의 기본 글자 크기를 44px로 설정합니다. */
+  font-size: 44px;
+}
+
+/* 모든 요소(*)에 적용되는 규칙입니다. */
+* {
+  /* padding과 border가 요소의 너비와 높이에 포함되도록 계산 방식을 변경합니다. */
+  /* 이를 통해 레이아웃 관리가 더 쉬워집니다. */
+  box-sizing: border-box;
+}
+
+/* body 태그에 적용되는 기본 스타일입니다. */
+body {
+  /* 자식 요소의 absolute 위치 기준이 되도록 설정합니다. */
+  position: relative;
+  /* 브라우저의 기본 바깥 여백을 제거하고, 좌우 자동 여백으로 콘텐츠를 중앙에 배치합니다. */
+  margin: 0 auto;
+  /* 위아래 안쪽 여백은 0, 좌우는 14px로 설정합니다. */
+  padding: 0 14px;
+  /* 'Do Hyeon' 폰트를 기본으로 사용하고, 없을 경우 sans-serif 계열 폰트를 사용합니다. */
+  font-family: "Do Hyeon", sans-serif;
+  /* 기본 글자 크기를 14px로 설정합니다. */
+  font-size: 14px;
+  /* 콘텐츠의 최대 너비를 1440px로 제한하여 너무 넓은 화면에서 레이아웃이 깨지는 것을 방지합니다. */
+  max-width: 1440px;
+  /* 한글 등에서 단어가 길어질 때 단어 단위로 줄바꿈을 하도록 설정합니다. */
+  word-break: keep-all;
+}
+
+/* a(링크) 태그의 기본 스타일을 정의합니다. */
+a {
+  /* 링크의 밑줄을 제거합니다. (오래된 브라우저 호환용) */
+  text-decoration-line: none;
+  /* 링크의 밑줄을 제거합니다. (현대적인 방식) */
+  text-decoration: none;
+  /* 링크의 글자색을 검은색으로 설정합니다. */
+  color: black;
+}
+
+/* 화면 상단에 고정되는 헤더 영역에 적용될 클래스입니다. */
+.sticky {
+  /* 위쪽 안쪽 여백을 10px로 설정합니다. */
+  padding-top: 10px;
+  /* 요소를 스크롤해도 화면 상단(top: 0)에 고정되도록 설정합니다. */
+  position: sticky;
+  top: 0;
+  /* 배경색을 설정합니다. */
+  background-color: rgb(60, 72, 107);
+  /* 다른 요소들보다 위에 보이도록 z-index를 높게 설정합니다. */
+  z-index: 100;
+  /* 최대 너비를 1440px로 제한합니다. */
+  max-width: 1440px;
+  /* padding과 border를 너비/높이에 포함시킵니다. */
+  box-sizing: border-box;
+  /* 아래쪽 바깥 여백을 10px로 설정합니다. */
+  margin-bottom: 10px;
+}
+
+/* header 태그의 스타일을 정의합니다. */
+header {
+  /* Flexbox 레이아웃을 사용하여 자식 요소(로고, 메뉴)를 가로로 배치합니다. */
+  display: flex;
+  flex-direction: row;
+  /* 자식 요소들을 양쪽 끝으로 정렬합니다. */
+  justify-content: space-between;
+  /* 자식 요소들을 세로 중앙에 정렬합니다. */
+  align-items: center;
+  /* 너비를 부모 요소의 100%로 설정합니다. */
+  width: 100%;
+  /* 높이를 100px로 설정합니다. */
+  height: 100px;
+  /* 텍스트를 중앙 정렬합니다. */
+  text-align: center;
+  /* 안쪽 여백을 10px로 설정합니다. */
+  padding: 10px;
+  /* padding과 border를 너비/높이에 포함시킵니다. */
+  box-sizing: border-box;
+  /* 글자색을 흰색으로 설정합니다. */
+  color: rgb(255, 255, 255);
+}
+
+/* 로고(#logo)의 스타일을 정의합니다. */
+#logo {
+  /* 글자 크기를 70px로 설정합니다. */
+  font-size: 70px;
+  /* 위아래 바깥 여백은 5px, 좌우는 0px로 설정합니다. */
+  margin: 5px 0px;
+  /* 마우스 커서를 올리면 포인터(손가락) 모양으로 변경합니다. */
+  cursor: pointer;
+}
+
+/* 메뉴 영역(#menu)의 스타일을 정의합니다. */
+#menu {
+  /* Flexbox 레이아웃을 사용하여 자식 요소(아이콘)들을 가로로 배치합니다. */
+  display: flex;
+  flex-direction: row;
+  /* 자식 요소들 사이에 동일한 간격을 둡니다. */
+  justify-content: space-around;
+  /* 자식 요소들을 세로 중앙에 정렬합니다. */
+  align-items: center;
+  /* 마우스 커서를 포인터 모양으로 변경합니다. */
+  cursor: pointer;
+  /* 글자 크기를 24px로 설정합니다. */
+  font-size: 24px;
+}
+
+/* 아이콘(.icon)에 공통으로 적용될 스타일입니다. */
+.icon {
+  /* Flexbox 레이아웃을 사용합니다. */
+  display: flex;
+  flex-direction: row;
+  /* 좌우 바깥 여백을 20px로 설정합니다. */
+  margin: 0 20px;
+  /* 자식 요소들을 세로 중앙에 정렬합니다. */
+  align-items: center;
+  /* 아이콘 색상을 설정합니다. */
+  color: rgb(249, 217, 73);
+  /* 텍스트 장식(밑줄 등)을 제거합니다. */
+  text-decoration: none;
+  /* 아이콘 크기를 1.8배로 확대합니다. */
+  transform: scale(1.8);
+}
+
+/* 아이콘에 마우스를 올렸을 때(.icon:hover)의 스타일입니다. */
+.icon:hover {
+  /* 글자를 더 굵게(900) 만듭니다. */
+  font-weight: 900;
+}
+
+/* footer(페이지 하단)의 스타일을 정의합니다. */
+footer {
+  /* 위쪽 테두리를 설정합니다. */
+  border-top: 1px solid rgb(230, 230, 230);
+  /* 위쪽 바깥 여백을 30px로 설정합니다. */
+  margin-top: 30px;
+  /* 글자색을 설정합니다. */
+  color: rgb(184, 184, 184);
+  /* 텍스트를 중앙 정렬합니다. */
+  text-align: center;
+  /* 위아래 바깥 여백은 15px, 좌우는 0px로 설정합니다. */
+  margin: 15px 0px;
+  /* 글자 크기를 12px로 설정합니다. */
+  font-size: 12px;
+  /* 줄 간격을 기본값의 150%로 설정합니다. */
+  line-height: 150%;
+}
+
+/* article 태그 바로 아래의 img 태그에 적용될 스타일입니다. */
+article > img {
+  /* 이미지의 너비를 부모 요소(article)의 100%로 설정합니다. */
+  width: 100%;
+  /* 이미지의 높이를 비율에 맞게 자동으로 조절합니다. */
+  height: auto;
+}

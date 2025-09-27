@@ -1,0 +1,73 @@
+<!-- HTML5 문서 유형임을 선언합니다. -->
+<!DOCTYPE html>
+<!-- <html>은 HTML 문서의 최상위 요소입니다. lang="en"은 문서의 주 언어가 영어임을 나타냅니다. -->
+<html lang="en">
+  <head>
+    <!-- 문자 인코딩을 UTF-8로 설정하여 다양한 언어의 문자가 깨지지 않도록 합니다. -->
+    <meta charset="UTF-8" />
+    <!-- 뷰포트 설정을 통해 모바일 기기 등 다양한 화면 크기에서 페이지가 적절하게 보이도록 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 브라우저 탭에 표시될 문서의 제목입니다. -->
+    <title>Document</title>
+    <!-- 외부 자바스크립트 파일을 불러옵니다. 상품 목록 등을 동적으로 생성하는 역할을 할 수 있습니다. -->
+    <script src="https://storage.googleapis.com/codingvalley/src/WPH_pD_indexLink.js"></script>
+    <!-- Google Material Symbols 아이콘을 사용하기 위한 폰트 링크입니다. -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+    <!-- Google Fonts 서버에 미리 연결하여 폰트 로딩 속도를 향상시킵니다. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <!-- 'Do Hyeon' 웹 폰트를 불러옵니다. -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap"
+    />
+    <!-- 웹사이트 전체에 적용되는 공통 스타일을 정의한 CSS 파일(global.css)을 연결합니다. -->
+    <link rel="stylesheet" href="./global.css" />
+    <!-- 이 페이지(index.html)에만 적용되는 특정 스타일을 정의한 CSS 파일(index.css)을 연결합니다. -->
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <!-- 헤더: 로고와 메뉴 버튼들이 위치하며, 'sticky' 클래스로 인해 화면 상단에 고정됩니다. -->
+    <header class="sticky">
+      <!-- 웹사이트 로고를 표시하는 부분입니다. -->
+      <div id="logo">💖어메이징마켓💖</div>
+      <!-- 네비게이션 메뉴 영역입니다. -->
+      <nav id="menu">
+        <!-- 장바구니 페이지로 이동하거나 장바구니 상태를 보여주는 버튼입니다. 'material-symbols-rounded' 클래스로 아이콘을 표시합니다. -->
+        <button class="icon icon-nav material-symbols-rounded" id="cart-button">
+          shopping_cart_checkout
+        </button>
+        <!-- 사용자 정보(마이페이지 등)로 이동하는 버튼입니다. -->
+        <button class="icon icon-nav material-symbols-rounded">person</button>
+      </nav>
+    </header>
+
+    <!-- 메인 콘텐츠: 배너 이미지와 메시지 박스가 위치합니다. -->
+    <main>
+      <!-- 메인 배너 이미지를 담는 영역입니다. -->
+      <article>
+        <img
+          src="https://storage.googleapis.com/codingvalley/src/WPH_pD_banner.webp"
+          alt="메인 배너"
+        />
+      </article>
+
+      <!-- 상품 추가 시 나타나는 알림 메시지 박스입니다. 'hidden' 클래스로 인해 기본적으로는 화면에 보이지 않습니다. -->
+      <div id="message-box" class="hidden">
+        <!-- '장바구니에 담기' 아이콘입니다. -->
+        <span class="icon material-symbols-rounded">add_shopping_cart</span>
+        <!-- 사용자에게 보여줄 알림 메시지입니다. -->
+        <span>상품이 장바구니에 추가되었습니다.</span>
+      </div>
+    </main>
+
+    <!-- 푸터: 저작권 정보가 표시됩니다. -->
+    <footer>AMAZING MARKET ⓒ 2024</footer>
+    <!-- 외부 JavaScript 파일(app.js)을 연결합니다. type="module"은 이 파일이 ES6 모듈임을 나타냅니다. -->
+    <!-- body 태그가 닫히기 직전에 script를 위치시키면, HTML 요소들이 모두 로드된 후에 스크립트가 실행되어 안정적으로 DOM을 조작할 수 있습니다. -->
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

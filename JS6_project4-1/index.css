@@ -1,0 +1,251 @@
+/* main */
+
+/* article 태그의 너비를 부모 요소의 100%로 설정합니다. */
+article {
+  width: 100%;
+}
+
+/* 장바구니 추가 아이콘(.icon-add-cart)의 색상을 설정합니다. */
+.icon-add-cart {
+  color: rgb(244, 80, 80);
+}
+
+/* 네비게이션 아이콘(.icon-nav)의 색상을 흰색으로 설정합니다. */
+.icon-nav {
+  color: rgb(255, 255, 255);
+}
+
+/* 섹션 제목(.section-title)의 스타일을 정의합니다. */
+.section-title {
+  background-color: rgb(244, 80, 80); /* 배경색 */
+  color: rgb(255, 255, 255); /* 글자색 */
+  margin-top: 60px; /* 위쪽 바깥 여백 */
+  margin-bottom: 0px; /* 아래쪽 바깥 여백 */
+  padding: 14px; /* 안쪽 여백 */
+  font-size: 40px; /* 글자 크기 */
+}
+
+/* 개별 상품(.item)의 레이아웃을 Grid로 설정합니다. */
+.item {
+  border-right: 1px solid rgb(60, 72, 107); /* 오른쪽 테두리 */
+  display: grid; /* Grid 레이아웃 사용 */
+  /* 행(row)을 200px과 나머지 공간(1fr)으로 나눕니다. */
+  grid-template-rows: 200px 1fr;
+  /* Grid 영역의 이름을 지정하여 각 요소가 어디에 위치할지 정의합니다. */
+  grid-template-areas:
+    "item-thumbnail"
+    "item-info";
+}
+
+/* 상품 썸네일(.item-thumbnail) 영역의 스타일을 정의합니다. */
+.item-thumbnail {
+  grid-area: item-thumbnail; /* 'item-thumbnail' 영역에 위치 */
+  border-bottom: 1px solid rgb(60, 72, 107); /* 아래쪽 테두리 */
+  background-position: center; /* 배경 이미지 중앙 정렬 */
+  background-size: cover; /* 배경 이미지가 영역을 꽉 채우도록 설정 */
+}
+
+/* 상품 정보(.item-info) 영역의 스타일을 정의합니다. */
+.item-info {
+  display: flex; /* Flexbox 레이아웃 사용 */
+  flex-direction: column; /* 자식 요소들을 세로로 배치 */
+  justify-content: flex-start; /* 위쪽부터 정렬 */
+  align-items: flex-start; /* 왼쪽부터 정렬 */
+  grid-area: item-info; /* 'item-info' 영역에 위치 */
+}
+
+/* 상품 이름(.item-name)의 스타일을 정의합니다. */
+.item-name {
+  margin: 10px 10px 5px 10px; /* 바깥 여백 (위, 오른쪽, 아래, 왼쪽) */
+  font-size: 25px; /* 글자 크기 */
+}
+
+/* 링크(a 태그)에 마우스를 올렸을 때의 스타일을 정의합니다. */
+a:hover {
+  color: rgb(244, 80, 80); /* 글자색 변경 */
+  transition: 0.5s; /* 0.5초 동안 부드럽게 색상 변경 */
+}
+
+/* 가격 정보(.price-info) 영역의 아래쪽 바깥 여백을 설정합니다. */
+.price-info {
+  margin-bottom: 10px;
+}
+
+/* 원래 가격(.item-price)의 스타일을 정의합니다. */
+.item-price {
+  display: inline; /* 인라인 요소로 표시 */
+  margin: 0px 0px 10px 10px; /* 바깥 여백 */
+  text-decoration-color: rgb(60, 72, 107); /* 취소선 색상 */
+  text-decoration-style: solid; /* 취소선 스타일 */
+  text-decoration: line-through; /* 취소선 추가 */
+  font-size: 25px; /* 글자 크기 */
+}
+
+/* 할인가(.saled-price)의 스타일을 정의합니다. */
+.saled-price {
+  display: inline; /* 인라인 요소로 표시 */
+  color: rgb(244, 80, 80); /* 글자색 */
+  font-size: 25px; /* 글자 크기 */
+}
+
+/* button 태그의 기본 스타일을 초기화합니다. */
+button {
+  background: inherit; /* 배경색을 부모 요소로부터 상속 */
+  border: none; /* 테두리 제거 */
+  box-shadow: none; /* 그림자 제거 */
+  border-radius: 0; /* 테두리 둥글기 제거 */
+  padding: 0; /* 안쪽 여백 제거 */
+  overflow: visible; /* 내용이 넘칠 경우 보이도록 설정 */
+  cursor: pointer; /* 마우스 커서를 포인터(손가락) 모양으로 변경 */
+}
+
+/* img 태그의 스타일을 정의합니다. */
+img {
+  width: 100%; /* 너비를 부모 요소의 100%로 설정 */
+  height: 100%; /* 높이를 부모 요소의 100%로 설정 */
+  object-fit: cover; /* 이미지 비율을 유지하면서 컨테이너를 꽉 채움 */
+}
+
+/* figure 태그의 기본 바깥 여백을 제거합니다. */
+figure {
+  margin: 0;
+}
+
+/* figcaption 태그를 화면에 보이지 않도록 숨깁니다. */
+figcaption {
+  display: none;
+}
+
+/* Flexbox를 이용해 자식 요소들을 양쪽 끝으로 정렬하는 유틸리티 클래스입니다. */
+.flex-between {
+  display: flex; /* Flexbox 레이아웃 사용 */
+  flex-direction: row; /* 자식 요소들을 가로로 배치 */
+  align-items: center; /* 세로 중앙 정렬 */
+  justify-content: space-between; /* 양쪽 끝으로 정렬 */
+  margin: 10px; /* 바깥 여백 */
+}
+
+/* 상품 목록을 담는 Grid 컨테이너(.grid)의 스타일을 정의합니다. */
+.grid {
+  width: 100%; /* 너비 100% */
+  border: 1px solid rgb(60, 72, 107); /* 테두리 */
+  border-right: none; /* 오른쪽 테두리만 제거 (각 item의 오른쪽 테두리와 겹치지 않게) */
+  display: grid; /* Grid 레이아웃 사용 */
+  /* 4개의 동일한 너비의 열(column)을 만듭니다. */
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  margin-bottom: 20px; /* 아래쪽 바깥 여백 */
+}
+
+/* 메시지 박스(#message-box)의 스타일을 정의합니다. */
+#message-box {
+  z-index: 1; /* 다른 요소들 위에 보이도록 z-index 설정 */
+  position: fixed; /* 화면에 고정 */
+  top: 45%; /* 화면 세로 중앙에 가깝게 위치 */
+  left: 50%; /* 화면 가로 중앙에 위치 */
+  /* transform을 이용해 요소의 정중앙을 화면의 정중앙에 맞춥니다. */
+  transform: translate(-50%, -50%);
+  background-color: rgb(255, 255, 255); /* 배경색 */
+  color: black; /* 글자색 */
+  padding: 4vw 3vw; /* 안쪽 여백 (뷰포트 너비에 비례) */
+  width: 35vw; /* 너비 (뷰포트 너비에 비례) */
+  font-size: 4vw; /* 글자 크기 (뷰포트 너비에 비례) */
+  border: 2px solid rgb(60, 72, 107); /* 테두리 */
+  border-radius: 5vw; /* 테두리 둥글기 (뷰포트 너비에 비례) */
+  flex-direction: column; /* 자식 요소 세로 배치 */
+  justify-content: center; /* 수직 중앙 정렬 */
+  align-items: center; /* 수평 중앙 정렬 */
+  text-align: center; /* 텍스트 중앙 정렬 */
+  display: flex; /* Flexbox 레이아웃 사용 */
+}
+
+/* 메시지 박스 안의 아이콘 스타일을 정의합니다. */
+#message-box span.icon {
+  padding: 1vw 0 2vw 0; /* 안쪽 여백 */
+  font-size: 4vw; /* 글자 크기 */
+  transform: scale(2); /* 크기를 2배로 확대 */
+  color: rgb(60, 72, 107); /* 아이콘 색상 */
+}
+
+/* .hidden 클래스가 #message-box에 추가되면 요소를 숨깁니다. */
+#message-box.hidden {
+  display: none;
+}
+
+/* --- 반응형 웹 디자인을 위한 미디어 쿼리 --- */
+
+/* 화면 너비가 947px 이하일 때 적용될 스타일입니다. (태블릿 등) */
+@media all and (max-width: 947px) {
+  body,
+  main {
+    margin: 0; /* body와 main의 바깥 여백 제거 */
+  }
+
+  .icon.icon-nav {
+    font-size: 30px; /* 네비게이션 아이콘 크기 조정 */
+    margin: 0 15px 0 15px; /* 여백 조정 */
+  }
+
+  .icon.icon-add-cart {
+    font-size: 25px; /* 장바구니 추가 아이콘 크기 조정 */
+  }
+
+  header {
+    height: 80px; /* 헤더 높이 조정 */
+  }
+
+  article {
+    height: fit-content; /* article 높이를 내용에 맞게 조정 */
+  }
+
+  #logo {
+    font-size: 40px; /* 로고 글자 크기 조정 */
+  }
+
+  .item-name,
+  .item-price,
+  .saled-price {
+    font-size: 20px; /* 상품 정보 글자 크기 조정 */
+    margin: 0; /* 여백 제거 */
+  }
+
+  .section-title {
+    font-size: 25px; /* 섹션 제목 글자 크기 조정 */
+  }
+
+  .icon {
+    margin: 0; /* 아이콘 여백 제거 */
+    font-size: 20px; /* 아이콘 크기 조정 */
+    transform: scale(2); /* 크기 2배 확대 */
+    padding: 5px; /* 안쪽 여백 추가 */
+  }
+}
+
+/* 화면 너비가 605px 이하일 때 적용될 스타일입니다. (모바일 등) */
+@media all and (max-width: 605px) {
+  .icon.icon-nav {
+    font-size: 15px; /* 네비게이션 아이콘 크기 추가 조정 */
+    margin: 0 5px 0 5px; /* 여백 추가 조정 */
+  }
+
+  .icon.icon-add-cart {
+    font-size: 12px; /* 장바구니 추가 아이콘 크기 추가 조정 */
+  }
+
+  header {
+    height: 50px; /* 헤더 높이 추가 조정 */
+  }
+
+  #logo {
+    font-size: 20px; /* 로고 글자 크기 추가 조정 */
+  }
+
+  .item-name,
+  .item-price,
+  .saled-price {
+    font-size: 9px; /* 상품 정보 글자 크기 추가 조정 */
+  }
+
+  .section-title {
+    font-size: 18px; /* 섹션 제목 글자 크기 추가 조정 */
+  }
+}
